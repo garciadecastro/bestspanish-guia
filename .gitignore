@@ -1,0 +1,8 @@
+# Carpeta local de la bóveda de Obsidian
+bestspanish/
+.obsidian/
+
+# Archivos temporales del sistema (Linux / macOS / Windows)
+.DS_Store
+Thumbs.db
+*~
